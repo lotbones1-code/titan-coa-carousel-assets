@@ -2,7 +2,7 @@
 
 Certificate-of-analysis (COA) image assets for Titan Peptide Lab. These document the third-party, independent lab testing behind each research peptide lot.
 
-**Website:** https://www.titanpeptidelab.com
+**Website:** https://www.titanpeptidelab.com/about/
 
 ## How verification works
 A real COA proves identity and purity for the exact lot in hand. Learn what to look for:
